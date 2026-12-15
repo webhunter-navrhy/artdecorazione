@@ -1,0 +1,16 @@
+{
+  "firma": "ART Decorazione",
+  "obor": "prodej a aplikace dekorativních stěrek (podlahy, stěny, koupelny, fasády)",
+  "mesto": "Ostrava",
+  "kontakt_osoba": "Daniel Majer",
+  "ton": "jednoduché a výstižné (klient), věcné",
+  "brand": {"logo": null, "barvy": null, "pismo": null},
+  "fotky": [{"soubor": "img/tadelakt-hladitko.jpg", "zdroj": "Wikimedia Commons, Eigenheym, CC BY-SA 4.0", "pozn": "ilustrační"}],
+  "fakta": [
+    {"fakt": "sídlo Ostrava", "zdroj": "mail u1 21889"},
+    {"fakt": "prodej a aplikace dekorativních stěrek na podlahy, stěny, koupelny, fasády", "zdroj": "mail u1 21889"},
+    {"fakt": "showroom se otevírá v březnu 2027", "zdroj": "mail u1 21889"},
+    {"fakt": "chce e-shop, správu produktů a realizací sám, FB/IG", "zdroj": "mail u1 21889"}
+  ],
+  "chybi": ["logo", "fotky realizací a showroomu", "sortiment: produkty, balení, ceny, odstíny", "jejich AI nástřel vizuálu", "IČO a fakturační údaje", "volba domény", "kontaktní e-mail / telefon pro web", "odkazy na FB/IG"]
+}

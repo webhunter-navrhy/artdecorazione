@@ -1,0 +1,119 @@
+{% extends "_base.html" %}
+{% set titulek = 'ART Decorazione – dekorativní stěrky a mikrocement, Ostrava' %}
+{% set cesta = '' %}
+{% block obsah %}
+<section class="hero" aria-labelledby="h1">
+  <canvas class="hero-plocha" data-typ="stuk" data-barva="#e3d7c4" data-seed="11" aria-hidden="true"></canvas>
+  <div class="wrap hero-obsah">
+    <p class="hero-nad">Dekorativní stěrky · Ostrava</p>
+    <h1 id="h1">Stěny a podlahy, které chcete <em>pohladit.</em></h1>
+    <p class="hero-text">Benátský štuk, mikrocement, tadelakt a fasádní stěrky. Materiál prodáme, nebo ho u vás naneseme – na podlahy, stěny, do koupelen i na fasády.</p>
+    <p class="hero-akce"><a class="tl" href="#vzornik">Projít vzorník</a> <a class="odkaz" href="#eshop">E-shop</a></p>
+  </div>
+  <p class="stitek" aria-hidden="true"><span>Vzorek č. 1</span> Benátský štuk, odstín Kost <span class="stitek-tip">pohněte myší – světlo se otočí</span></p>
+</section>
+
+<section class="sekce kam" id="kam" aria-labelledby="kam-h">
+  <div class="wrap">
+    <h2 id="kam-h">Kam stěrku</h2>
+    <ul class="rejstrik" role="list">
+      {% for p in data.plochy %}
+      <li class="radek">
+        <h3>{{ p.nazev }}</h3>
+        <p>{{ p.text }}</p>
+        <canvas class="pas" data-typ="{{ p.typ }}" data-barva="{{ p.barva }}" data-seed="{{ loop.index * 3 }}" aria-hidden="true"></canvas>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="sekce vzornik" id="vzornik" aria-labelledby="vz-h">
+  <div class="wrap vz-mrizka">
+    <div class="vz-plocha-ram">
+      <canvas class="vz-plocha" aria-label="Náhled vybraného povrchu" role="img"></canvas>
+      <p class="vz-popisek" aria-live="polite"></p>
+    </div>
+    <div class="vz-ovladani">
+      <h2 id="vz-h">Vzorník</h2>
+      <p class="vz-uvod">Vyberte povrch a odstín. Posuvníkem natočte světlo – stěrka se teprve v bočním světle ukáže celá.</p>
+      <div class="vz-zalozky" role="tablist" aria-label="Povrch">
+        {% for p in data.povrchy %}<button role="tab" aria-selected="{{ 'true' if loop.first else 'false' }}" data-id="{{ p.id }}" data-seed="{{ p.seed }}">{{ p.nazev }}</button>{% endfor %}
+      </div>
+      {% for p in data.povrchy %}
+      <div class="vz-info" data-pro="{{ p.id }}" {% if not loop.first %}hidden{% endif %}>
+        <p class="vz-kam">{{ p.kam }}</p>
+        <p>{{ p.popis }}</p>
+      </div>
+      {% endfor %}
+      <fieldset class="vz-odstiny">
+        <legend>Odstín</legend>
+        {% for o in data.odstiny %}<label class="cip"><input type="radio" name="odstin" value="{{ o.hex }}" data-nazev="{{ o.nazev }}" {% if loop.first %}checked{% endif %}><span style="--c:{{ o.hex }}"></span><b>{{ o.nazev }}</b></label>{% endfor %}
+      </fieldset>
+      <label class="vz-svetlo">Úhel světla <input type="range" min="0" max="360" value="215" step="1"></label>
+      <p class="pozn">Odstíny jsou orientační. Přesný vzorník barev podle vašeho sortimentu doplníme.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sekce eshop" id="eshop" aria-labelledby="es-h">
+  <div class="wrap">
+    <div class="es-hlava">
+      <h2 id="es-h">E-shop</h2>
+      <p>Materiál i nářadí domů. Produkty, fotky a ceny si budete měnit sami v administraci.</p>
+    </div>
+    <ul class="produkty" role="list">
+      {% for p in data.produkty %}
+      <li class="produkt">
+        <canvas class="vzorek" data-typ="{{ p.typ }}" data-barva="{{ p.barva }}" data-seed="{{ loop.index + 20 }}" aria-hidden="true"></canvas>
+        <h3>{{ p.nazev }}</h3>
+        <p class="baleni">{{ p.baleni }}</p>
+        <p class="cena">Cenu doplníme</p>
+        <button class="do-kosiku" type="button">Do košíku</button>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="pozn">Ukázka e-shopu: sortiment, balení a ceny doplníme podle vás. Hotový e-shop umí platbu kartou i převodem, dopravu, faktury a obchodní podmínky.</p>
+  </div>
+</section>
+
+<section class="sekce realizace" id="realizace" aria-labelledby="re-h">
+  <div class="wrap re-mrizka">
+    <figure class="re-foto">
+      {{ img('tadelakt-hladitko.jpg', 'Ruka leští tyrkysovou tadelaktovou stěnu kamenným hladítkem', sizes='(max-width: 52rem) 100vw, 55vw') }}
+      <figcaption>Ilustrační foto – sem přijdou vaše realizace.</figcaption>
+    </figure>
+    <div class="re-text">
+      <h2 id="re-h">Realizace</h2>
+      <p>Hotovou zakázku vyfotíte mobilem a do pár minut je na webu. Bez programátora, bez čekání.</p>
+      <div class="admin" aria-label="Ukázka administrace">
+        <p class="admin-lista"><span>Administrace</span> Nová realizace</p>
+        <p class="admin-pole"><span>Název</span> Koupelna, Ostrava-Poruba</p>
+        <p class="admin-pole"><span>Povrch</span> Tadelakt, odstín Šalvěj</p>
+        <div class="admin-fotky"><i></i><i></i><i class="plus">+</i></div>
+        <p class="admin-tl">Zveřejnit</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sekce postup" aria-labelledby="po-h">
+  <div class="wrap">
+    <h2 id="po-h">Jak to probíhá</h2>
+    <ol class="kroky">
+      {% for k in data.postup %}<li><h3>{{ k.nazev }}</h3><p>{{ k.text }}</p></li>{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="sekce kontakt" id="kontakt" aria-labelledby="ko-h">
+  <div class="wrap ko-mrizka">
+    <div>
+      <h2 id="ko-h">Showroom v Ostravě</h2>
+      <p class="ko-velky">Otevíráme v březnu 2027.</p>
+      <p>Napište, co chystáte – podlahu, koupelnu, stěnu nebo fasádu – a ozveme se.</p>
+    </div>
+    {% include "_formular.html" %}
+  </div>
+</section>
+{% endblock %}

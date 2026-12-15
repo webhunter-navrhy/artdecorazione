@@ -1,0 +1,34 @@
+[
+  {
+    "nazev": "Kost",
+    "hex": "#e6dccb"
+  },
+  {
+    "nazev": "Písek",
+    "hex": "#cdb89a"
+  },
+  {
+    "nazev": "Terakota",
+    "hex": "#b8714e"
+  },
+  {
+    "nazev": "Šalvěj",
+    "hex": "#9fa58f"
+  },
+  {
+    "nazev": "Břidlice",
+    "hex": "#77777a"
+  },
+  {
+    "nazev": "Grafit",
+    "hex": "#4a4744"
+  },
+  {
+    "nazev": "Mosaz",
+    "hex": "#a88a5c"
+  },
+  {
+    "nazev": "Tyrkys",
+    "hex": "#3d9a9c"
+  }
+]

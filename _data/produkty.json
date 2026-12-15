@@ -1,0 +1,38 @@
+[
+  {
+    "nazev": "Benátský štuk",
+    "baleni": "balení doplníme",
+    "typ": "stuk",
+    "barva": "#e6dccb"
+  },
+  {
+    "nazev": "Mikrocement – sada na podlahu",
+    "baleni": "balení doplníme",
+    "typ": "mikrocement",
+    "barva": "#bdb7ae"
+  },
+  {
+    "nazev": "Tadelakt",
+    "baleni": "balení doplníme",
+    "typ": "tadelakt",
+    "barva": "#c98f68"
+  },
+  {
+    "nazev": "Stěrka betonový vzhled",
+    "baleni": "balení doplníme",
+    "typ": "beton",
+    "barva": "#9c9892"
+  },
+  {
+    "nazev": "Metalická stěrka",
+    "baleni": "balení doplníme",
+    "typ": "metal",
+    "barva": "#a88a5c"
+  },
+  {
+    "nazev": "Ochranný vosk a lak",
+    "baleni": "balení doplníme",
+    "typ": "stuk",
+    "barva": "#efe9df"
+  }
+]

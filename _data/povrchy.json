@@ -1,0 +1,44 @@
+[
+  {
+    "id": "stuk",
+    "nazev": "Benátský štuk",
+    "kam": "stěny, stropy, krby",
+    "popis": "Vápenný štuk nanášený v tenkých vrstvách a hlazený nerezovým hladítkem do zrcadlového lesku. Hloubka vzniká překrýváním tahů – každá stěna je jiná.",
+    "seed": 11
+  },
+  {
+    "id": "mikrocement",
+    "nazev": "Mikrocement",
+    "kam": "podlahy, schody, koupelny, nábytek",
+    "popis": "Tenká cementová stěrka bez spár. Položí se i na starou dlažbu, takže podlaha nemusí ven. Po zapečetění snese běžný provoz domácnosti.",
+    "seed": 5
+  },
+  {
+    "id": "tadelakt",
+    "nazev": "Tadelakt",
+    "kam": "koupelny, sprchové kouty, umyvadla",
+    "popis": "Marocká vápenná omítka leštěná kamenem a ošetřená mýdlem. Odpuzuje vodu, a proto patří do koupelen místo obkladu.",
+    "seed": 8
+  },
+  {
+    "id": "beton",
+    "nazev": "Betonový vzhled",
+    "kam": "podlahy, stěny, komerční prostory",
+    "popis": "Stěrka napodobující pohledový beton i s drobnými pórky. Industriální vzhled bez váhy a prachu skutečného betonu.",
+    "seed": 3
+  },
+  {
+    "id": "metal",
+    "nazev": "Metalický efekt",
+    "kam": "akcentní stěny, recepce, nábytek",
+    "popis": "Stěrka s kovovým pigmentem, která se mění podle úhlu světla – od matné mosazi po teplý lesk.",
+    "seed": 9
+  },
+  {
+    "id": "fasada",
+    "nazev": "Fasádní stěrka",
+    "kam": "fasády, ploty, venkovní stěny",
+    "popis": "Zrnitá venkovní úprava odolná povětrnosti. Jednolitá plocha bez spár s jemnou strukturou.",
+    "seed": 4
+  }
+]

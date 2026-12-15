@@ -1,0 +1,55 @@
+{
+  "slug": "artdecorazione",
+  "nazev": "ART Decorazione",
+  "url": "https://webhunter-navrhy.github.io/artdecorazione/",
+  "base": "/artdecorazione/",
+  "lang": "cs",
+  "popis": "Dekorativní stěrky na podlahy, stěny, koupelny i fasády v Ostravě. Benátský štuk, mikrocement, tadelakt – prodej, e-shop i aplikace. Showroom od března 2027.",
+  "navrh": true,
+  "domena": "",
+  "og_image": "tadelakt-hladitko.jpg",
+  "logo": "",
+  "theme_color": "#f2eee8",
+  "typ": "HomeAndConstructionBusiness",
+  "ico": "",
+  "kontakt": {
+    "email": "",
+    "telefon": "",
+    "adresa": {
+      "ulice": "",
+      "psc": "",
+      "mesto": "Ostrava",
+      "zeme": "CZ"
+    }
+  },
+  "oteviraci_doba": [],
+  "sameas": [],
+  "cenove_rozpeti": "",
+  "formular": {
+    "endpoint": "",
+    "demo": true,
+    "predmet": "Poptávka z webu ART Decorazione"
+  },
+  "nav": [
+    {
+      "text": "Kam",
+      "href": "#kam"
+    },
+    {
+      "text": "Vzorník",
+      "href": "#vzornik"
+    },
+    {
+      "text": "E-shop",
+      "href": "#eshop"
+    },
+    {
+      "text": "Realizace",
+      "href": "#realizace"
+    },
+    {
+      "text": "Kontakt",
+      "href": "#kontakt"
+    }
+  ]
+}

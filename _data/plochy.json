@@ -1,0 +1,26 @@
+[
+  {
+    "nazev": "Podlahy",
+    "text": "Bez spár, i přes starou dlažbu. Do obýváků, kuchyní i obchodů.",
+    "typ": "mikrocement",
+    "barva": "#bdb7ae"
+  },
+  {
+    "nazev": "Stěny",
+    "text": "Od tichého matu po hluboký lesk benátského štuku.",
+    "typ": "stuk",
+    "barva": "#e0d3bf"
+  },
+  {
+    "nazev": "Koupelny",
+    "text": "Sprchový kout bez obkladů a bez spár, které černají.",
+    "typ": "tadelakt",
+    "barva": "#c98f68"
+  },
+  {
+    "nazev": "Fasády",
+    "text": "Jednolitá venkovní plocha s jemnou strukturou.",
+    "typ": "fasada",
+    "barva": "#d9cfbf"
+  }
+]
