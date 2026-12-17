@@ -1,6 +1,6 @@
 {
   "slug": "artdecorazione",
-  "nazev": "ART Decorazione",
+  "nazev": "Arte Creazione",
   "url": "https://webhunter-navrhy.github.io/artdecorazione/",
   "base": "/artdecorazione/",
   "lang": "cs",
@@ -8,7 +8,7 @@
   "navrh": true,
   "domena": "",
   "og_image": "tadelakt-hladitko.jpg",
-  "logo": "",
+  "logo": "img/logo.svg",
   "theme_color": "#f2eee8",
   "typ": "HomeAndConstructionBusiness",
   "ico": "",
@@ -28,7 +28,7 @@
   "formular": {
     "endpoint": "",
     "demo": true,
-    "predmet": "Poptávka z webu ART Decorazione"
+    "predmet": "Poptávka z webu Arte Creazione"
   },
   "nav": [
     {
