@@ -1,0 +1,23 @@
+[
+  {
+    "stitek": "Březen 2027",
+    "nazev": "V Ostravě otevíráme showroom",
+    "text": "Materiály, struktury a barevné možnosti si prohlédnete naživo. Adresu a otevírací dobu zveřejníme tady.",
+    "typ": "tadelakt",
+    "barva": "#b9a68c"
+  },
+  {
+    "stitek": "Ukázka",
+    "nazev": "Nová realizace",
+    "text": "Sem přijde krátká zpráva s fotkou z hotové zakázky.",
+    "typ": "mikrocement",
+    "barva": "#a9a59d"
+  },
+  {
+    "stitek": "Ukázka",
+    "nazev": "Nový materiál v e-shopu",
+    "text": "Sem přijde představení novinky v sortimentu s odkazem do e-shopu.",
+    "typ": "stuk",
+    "barva": "#d8c3a5"
+  }
+]

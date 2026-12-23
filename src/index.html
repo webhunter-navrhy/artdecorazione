@@ -97,12 +97,50 @@
   </div>
 </section>
 
+<section class="sekce novinky" id="novinky" aria-labelledby="no-h">
+  <div class="wrap">
+    <h2 id="no-h">Novinky</h2>
+    <ul class="no-mrizka">
+      {% for n in data.novinky %}
+      <li class="novinka">
+        <canvas class="vzorek" data-typ="{{ n.typ }}" data-barva="{{ n.barva }}" data-seed="{{ loop.index + 40 }}" aria-hidden="true"></canvas>
+        <div>
+          <p class="no-stitek">{{ n.stitek }}</p>
+          <h3>{{ n.nazev }}</h3>
+          <p>{{ n.text }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
 <section class="sekce postup" aria-labelledby="po-h">
   <div class="wrap">
     <h2 id="po-h">Jak to probíhá</h2>
     <ol class="kroky">
       {% for k in data.postup %}<li><h3>{{ k.nazev }}</h3><p>{{ k.text }}</p></li>{% endfor %}
     </ol>
+  </div>
+</section>
+
+<section class="sekce spolupracujeme" id="spolupracujeme" aria-labelledby="sp-h">
+  <div class="wrap">
+    <h2 id="sp-h">Spolupracujeme</h2>
+    <div class="sp-mrizka">
+      <div>
+        <h3>Se značkami</h3>
+        <ul class="sp-znacky">
+          {% for z in data.znacky %}<li>{{ z }}</li>{% endfor %}
+        </ul>
+        <p class="pozn">Loga značek doplníme.</p>
+      </div>
+      <div class="sp-firmy">
+        <h3>S profesionály a realizačními firmami</h3>
+        <p>Nabízíme materiály pro řemeslníky, designéry a realizační společnosti. Velkoobchodní podmínky a individuální ceny připravíme podle rozsahu spolupráce.</p>
+        <a class="tl" href="#kontakt">Poptat spolupráci</a>
+      </div>
+    </div>
   </div>
 </section>
 
